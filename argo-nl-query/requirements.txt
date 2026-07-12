@@ -1,0 +1,20 @@
+# Argo NL Query — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Data layer (direct GDAC download, no argopy needed)
+pandas>=2.0
+pyarrow>=14.0
+truststore>=0.9
+
+# Visualization
+plotly>=5.18
+
+# LLM communication (Ollama HTTP API)
+requests>=2.28
+
+# Web API (v2)
+fastapi>=0.104
+uvicorn>=0.24
+
+# Dev / testing
+pytest>=7.4
